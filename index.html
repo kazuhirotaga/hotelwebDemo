@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Komorebi Ryokan | 木漏れ日旅館</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;600&family=Zen+Old+Mincho:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <div id="app">
+      <header id="header" class="header">
+        <nav class="nav">
+          <div class="logo">
+            <a href="#">木漏れ日</a>
+          </div>
+          <button class="menu-toggle" aria-label="Menu">
+            <span class="line"></span>
+            <span class="line"></span>
+          </button>
+          <ul class="nav-links">
+            <li><a href="#about">Concept</a></li>
+            <li><a href="#rooms">Rooms</a></li>
+            <li><a href="#onsen">Onsen</a></li>
+            <li><a href="#dining">Dining</a></li>
+            <li><a href="#access">Access</a></li>
+            <li><a href="#reserve" class="btn-reserve">Reserve</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main>
+        <section id="hero" class="hero">
+          <div class="hero-content">
+            <h1 class="vertical-text">静寂と<br>光の<br>調和</h1>
+            <p class="subtitle">Harmony of Silence and Light</p>
+          </div>
+          <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="line"></div>
+          </div>
+        </section>
+
+        <section id="about" class="section about">
+          <div class="container">
+            <div class="about-grid">
+              <div class="about-text">
+                <h2 class="section-title">Concept</h2>
+                <p class="lead">Escape to a world where time slows down.</p>
+                <p>
+                  Located in the heart of Kyoto's hidden mountains, Komorebi Ryokan offers a sanctuary for the soul. 
+                  Experience the traditional Omotenashi hospitality blended with modern luxury.
+                </p>
+                <p class="japanese-text">
+                  京都の奥座敷、静寂に包まれた隠れ家。<br>
+                  木漏れ日が織りなす自然の芸術と、<br>
+                  心尽くしのおもてなし。<br>
+                  日常を忘れ、心安らぐひとときを。
+                </p>
+              </div>
+              <div class="about-image placeholder-image">
+                <!-- Image will go here -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="rooms" class="section rooms">
+          <div class="container">
+            <h2 class="section-title center">Guest Rooms</h2>
+            <p class="section-subtitle center">客室</p>
+            <div class="room-grid">
+              <div class="room-card">
+                <div class="room-image placeholder-image"></div>
+                <div class="room-info">
+                  <h3>The Garden Suite</h3>
+                  <p>Private garden view with open-air bath.</p>
+                  <a href="#" class="link-arrow">View Details</a>
+                </div>
+              </div>
+              <div class="room-card">
+                <div class="room-image placeholder-image"></div>
+                <div class="room-info">
+                  <h3>Mountain View Tatami</h3>
+                  <p>Traditional aesthetics with panoramic views.</p>
+                  <a href="#" class="link-arrow">View Details</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="onsen" class="section onsen">
+          <div class="onsen-bg placeholder-image"></div>
+          <div class="onsen-content">
+            <h2>Onsen</h2>
+            <p>Natural hot springs to rejuvenate your body and mind.</p>
+            <a href="#" class="btn-outline">Discover Spa</a>
+          </div>
+        </section>
+
+        <section id="dining" class="section dining">
+          <div class="container">
+            <div class="dining-layout">
+              <div class="dining-info">
+                <h2 class="section-title">Seasonal Kaiseki</h2>
+                <p>
+                  Our master chefs curate a seasonal menu using the finest local ingredients. 
+                  A visual and culinary masterpiece.
+                </p>
+                <a href="#" class="link-arrow">View Menu</a>
+              </div>
+              <div class="dining-image placeholder-image"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="container">
+          <div class="footer-grid">
+            <div class="footer-logo">
+              <h3>木漏れ日旅館</h3>
+              <p>Komorebi Ryokan</p>
+            </div>
+            <div class="footer-links">
+              <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Rooms</a></li>
+                <li><a href="#">Spa</a></li>
+                <li><a href="#">Dining</a></li>
+              </ul>
+            </div>
+            <div class="footer-contact">
+              <p>123 Kyoto Mountain Rd, Kyoto, Japan</p>
+              <p>+81 75-123-4567</p>
+              <p>info@komorebi-ryokan.jp</p>
+            </div>
+          </div>
+          <div class="copyright">
+            &copy; 2025 Komorebi Ryokan. All rights reserved.
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
